@@ -1,0 +1,44 @@
+SAYEEMCARE — INSTALLABLE WEB APP (PWA)
+======================================
+
+WHAT'S INCLUDED
+- Patient directory
+- Appointment booking
+- Prescription drafting and printing
+- Physiotherapy / rehabilitation plans
+- ChatGPT Bhai shortcut (opens ChatGPT with your question)
+- Local JSON backup and restore
+- Clinic name, address and practitioner list settings
+- Offline app shell / installable PWA support
+
+IMPORTANT
+1. This is a starter prototype, not a secure electronic medical record system.
+2. Records are stored in the browser on the device. They are not encrypted or synced.
+3. Do not enter real patient identifiers or sensitive clinical records yet.
+4. A proper in-app ChatGPT connection needs a secure server and an OpenAI API key.
+   A ChatGPT subscription does not automatically include API usage.
+5. No payment page or payment processing is included.
+
+HOW TO PUT IT ON YOUR ANDROID PHONE (FREE HOSTING OPTION)
+1. Extract this ZIP on a computer.
+2. Create a free GitHub account and a new public repository named sayeemcare.
+3. Upload ALL files from this folder to the repository root (index.html, manifest.webmanifest, sw.js, icon.svg).
+4. In GitHub repository: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Wait for the Pages URL shown there (usually https://YOUR-USERNAME.github.io/sayeemcare/).
+6. Open that HTTPS URL in Chrome on Android.
+7. Chrome menu ⋮ > Install app or Add to Home screen.
+8. SayeemCare will appear on your phone like an app.
+
+If you only have a phone, GitHub's website can still be used in Chrome, but uploading several files is easier from a computer.
+
+FIRST SETUP
+Open Settings & Backup inside SayeemCare:
+- Enter clinic name and address.
+- Add doctor / therapist names, one per line.
+- Save profile.
+No clinic name or doctor list is fixed in the app.
+
+CHATGPT BHAI
+The assistant shortcut opens ChatGPT in a new tab with the question you typed. It is not yet embedded as an in-app AI chat. For that, a secure backend and API integration are required; never paste an API key into the HTML app.
+
+This ZIP is a prototype package, not a deployed public website. No hosting account has been created for you.
